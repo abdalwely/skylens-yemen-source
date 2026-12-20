@@ -1,0 +1,234 @@
+[
+  {
+    "method": "GET",
+    "path": "/"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/backups"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/complete"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/backups/jobs/active"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/jobs/create"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/backups/jobs/recent"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/jobs/restore-upload"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/backups/jobs/{job_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/jobs/{job_id}/acknowledge-recovery"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/jobs/{name}/restore"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/jobs/{name}/validate"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/restore-upload"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/backups/{name}"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/backups/{name}/download"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/{name}/restore"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/backups/{name}/validate"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/demo/cleanup"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/demo/hide-all"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/demo/items"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/demo/restore"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/demo/show-all"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/media"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/settings"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/stats"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/storage/object"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/storage/private-object"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/upload"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/users/{user_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users/{user_id}/reset-password"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/{resource}"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/{resource}"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/{resource}/bulk"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/{resource}/{oid}"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/{resource}/{oid}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/{resource}/{oid}/media/{media_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/{resource}/{oid}/media/{media_id}/replace"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/change-password"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout"
+  },
+  {
+    "method": "GET",
+    "path": "/auth/me"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/refresh"
+  },
+  {
+    "method": "GET",
+    "path": "/cities"
+  },
+  {
+    "method": "GET",
+    "path": "/cities/{slug}"
+  },
+  {
+    "method": "GET",
+    "path": "/countries"
+  },
+  {
+    "method": "GET",
+    "path": "/countries/{slug}"
+  },
+  {
+    "method": "GET",
+    "path": "/health"
+  },
+  {
+    "method": "GET",
+    "path": "/media/{resource}/{slug}/{media_id}/signed-url"
+  },
+  {
+    "method": "GET",
+    "path": "/pages/{slug}"
+  },
+  {
+    "method": "GET",
+    "path": "/portfolio"
+  },
+  {
+    "method": "GET",
+    "path": "/portfolio/{slug}"
+  },
+  {
+    "method": "GET",
+    "path": "/projects"
+  },
+  {
+    "method": "GET",
+    "path": "/projects/{slug}"
+  },
+  {
+    "method": "GET",
+    "path": "/services"
+  },
+  {
+    "method": "GET",
+    "path": "/settings"
+  },
+  {
+    "method": "GET",
+    "path": "/stats"
+  }
+]
