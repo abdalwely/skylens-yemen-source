@@ -141,7 +141,7 @@ export default function BackupsPage() {
       }
     }, 1200);
     return () => { alive = false; window.clearInterval(timer); };
-  }, [activeJob?.job_id, load]);
+ }, [activeJob?.job_id, activeJob?.file, load]);
 
   const acknowledgeInterruptedRestore = async (job) => {
     const confirmed = window.confirm("هل راجعت حالة قاعدة البيانات وملفات المعاينة بعد انقطاع الاستعادة، وتأكدت من عدم وجود عملية استعادة جارية؟ لن يستأنف النظام الاستعادة تلقائيًا.");
