@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /api/
+
+Sitemap: https://skylens-yemen-source-27bwf.vercel.app/sitemap.xml
