@@ -562,7 +562,7 @@ async def upload_media_file(file, kind: str):
     public_url = f"{public_base}/storage/v1/object/public/{quote(bucket, safe='')}/{encoded}"
     return {"url": public_url, "storage_path": object_path, "storage_bucket": bucket,
             "name": Path(file.filename or "media").name, "size": len(content),
-            "content_type": mime, "kind": kind, "private": False}
+            "content_type": mime, "kind": kind, "private": False} 
 
 
 
