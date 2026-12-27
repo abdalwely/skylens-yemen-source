@@ -18,6 +18,7 @@ import {
   Eyebrow,
 } from "@/components/Reveal";
 import PortfolioCard from "@/components/PortfolioCard";
+import SocialLinksSection from "@/components/SocialLinksSection";
 import Marquee from "@/components/Marquee";
 import { HudFrame, RecBadge, TelemetryBar, Loader } from "@/components/HUD";
 
@@ -452,6 +453,12 @@ function HomeInner() {
           </Stagger>
         </div>
       </section>
+
+      {/* Social media links */}
+      <SocialLinksSection
+        socials={settings?.contact?.socials}
+        testIdPrefix="home-social"
+      />
 
       {/* CTA */}
       <section data-testid="home-cta-section" className="px-5 pb-24 md:px-10">
