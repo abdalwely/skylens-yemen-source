@@ -37,7 +37,7 @@ async function loadLocalEnv() {
 
 async function main() {
   await loadLocalEnv();
-  const rawSiteUrl = process.env.SITE_URL || process.env.REACT_APP_SITE_URL;
+  const rawSiteUrl = process.env.SITE_URL || process.env.REACT_APP_SITE_URL || "https://skylensyemen.com";
   const rawApiUrl = process.env.SITEMAP_API_URL || process.env.REACT_APP_BACKEND_URL;
   if (!rawSiteUrl || !rawApiUrl) {
     throw new Error("Set SITE_URL and SITEMAP_API_URL (or REACT_APP_BACKEND_URL) before generating the sitemap.");
