@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://skylensyemen.com/sitemap.xml
+Sitemap: https://www.skylensyemen.com/sitemap.xml

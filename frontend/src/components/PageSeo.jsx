@@ -20,7 +20,7 @@ function absoluteImageUrl(image) {
   // Use absolute image URLs supplied by the CMS. Relative upload paths may
   // belong to the API host, so use the reliable, public social preview instead.
   if (/^https?:\/\//i.test(candidate)) return candidate;
-  return `${window.location.origin}${DEFAULT_IMAGE}`;
+  return `https://www.skylensyemen.com${DEFAULT_IMAGE}`;
 }
 
 export default function PageSeo({
@@ -42,7 +42,7 @@ export default function PageSeo({
       .replace(/\s+/g, " ")
       .trim()
       .slice(0, 320);
-    const canonicalUrl = `${window.location.origin}${window.location.pathname}`;
+    const canonicalUrl = `https://www.skylensyemen.com${window.location.pathname}`;
     const shareImage = absoluteImageUrl(image);
 
     document.documentElement.lang = lang;

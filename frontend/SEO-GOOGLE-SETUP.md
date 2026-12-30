@@ -1,41 +1,28 @@
-# Skylens Yemen — SEO and Google Search setup
+# SkyLens Yemen — SEO deployment notes
 
-This frontend package includes SEO improvements for the public website.
+This frontend uses React Router (client-side rendering) and includes route-level metadata through `src/components/PageSeo.jsx`. The canonical public host is `https://www.skylensyemen.com/`, matching the preferred host reported by Google Search Console.
 
-## Included changes
-- Google Search Console HTML verification file copied to `public/`.
-- Arabic homepage title and description focused on aerial drone photography and visual production in Yemen.
-- Open Graph and Twitter large-image preview metadata.
-- A 1200×630 social/search preview image at `public/images/skylens-yemen-og.jpg`.
+## SEO changes in this package
+- Consistent `www` canonical URL in the HTML shell and route-level metadata.
+- Arabic homepage title and description, robots directives, Open Graph and Twitter preview metadata.
 - Organization and WebSite JSON-LD structured data.
-- `robots.txt` pointing to the sitemap.
-- A starter `sitemap.xml` for the public pages.
-- Improved route-level metadata fallback in `src/components/PageSeo.jsx`.
+- `robots.txt` references the canonical sitemap URL and disallows private admin/API paths.
+- `sitemap.xml` lists the seven public top-level pages.
+- Existing route-level SEO metadata remains in place for the homepage, services, portfolio, locations, cities, about, contact, and detail pages.
+- Removed references to a PNG favicon that is not present; the existing SVG favicon is used.
 
 ## Deploy
-1. Upload/commit the contents of this frontend folder to the same frontend project on Vercel.
-2. Redeploy the frontend.
-3. Verify these URLs after deployment:
-   - `/googlecc3a467759069ef3.html`
-   - `/robots.txt`
-   - `/sitemap.xml`
-   - `/images/skylens-yemen-og.jpg`
-4. In Google Search Console, open the URL-prefix property for:
-   `https://skylens-yemen-source-27bwf.vercel.app`
-5. Choose HTML file verification and click Verify.
-6. Submit `sitemap.xml` from the Sitemaps section.
-7. Use URL Inspection for the homepage and request indexing.
+1. Deploy the contents of the `frontend` directory to the existing frontend hosting project. Do not replace or redeploy the backend for these frontend SEO changes.
+2. Confirm that these URLs load successfully:
+   - `https://www.skylensyemen.com/`
+   - `https://www.skylensyemen.com/robots.txt`
+   - `https://www.skylensyemen.com/sitemap.xml`
+   - `https://www.skylensyemen.com/favicon.svg`
+   - `https://www.skylensyemen.com/images/skylens-yemen-og.jpg`
+3. In Google Search Console, inspect the `www` homepage and each important public route, then request indexing where appropriate.
+4. Submit `https://www.skylensyemen.com/sitemap.xml` in the Sitemaps report. If the old non-www sitemap is already submitted, it can remain temporarily; after confirming the new sitemap is processed, remove the old entry if desired.
 
-## If you connect a custom domain
-Replace `https://skylens-yemen-source-27bwf.vercel.app` with the final canonical domain in:
-- `public/index.html`
-- `public/robots.txt`
-- `public/sitemap.xml`
-
-Also update the site URL in the Google Search Console property.
-
-## Important notes
-- Google decides whether and when a thumbnail appears in search results; metadata and image accessibility improve eligibility but cannot guarantee a picture in every result.
-- Social preview images (Open Graph/Twitter) are not a guarantee of a Google Search thumbnail.
-- The site is a React single-page application. Route metadata is updated after React loads; for stronger per-route indexing and social previews, consider prerendering or server-side rendering later.
-- No API, backend, database, authentication, or admin files were changed.
+## Important
+- These changes improve technical metadata and sitemap consistency; they do not guarantee ranking or immediate indexing.
+- This is a React single-page application. Route metadata is updated after JavaScript loads. For stronger initial HTML per-route SEO and social previews, prerendering or server-side rendering is a future improvement.
+- No backend, API, database, authentication, or admin functionality was changed.

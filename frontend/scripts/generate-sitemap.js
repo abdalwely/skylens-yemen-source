@@ -37,13 +37,14 @@ async function loadLocalEnv() {
 
 async function main() {
   await loadLocalEnv();
-  const rawSiteUrl = process.env.SITE_URL || process.env.REACT_APP_SITE_URL || "https://skylensyemen.com";
+  const rawSiteUrl = process.env.SITE_URL || process.env.REACT_APP_SITE_URL || "https://www.skylensyemen.com";
   const rawApiUrl = process.env.SITEMAP_API_URL || process.env.REACT_APP_BACKEND_URL;
   if (!rawSiteUrl || !rawApiUrl) {
     throw new Error("Set SITE_URL and SITEMAP_API_URL (or REACT_APP_BACKEND_URL) before generating the sitemap.");
   }
 
   const site = new URL(rawSiteUrl);
+  if (site.hostname === "skylensyemen.com") site.hostname = "www.skylensyemen.com";
   const api = new URL(rawApiUrl);
   if (site.hostname === "your-domain.example" || api.hostname === "YOUR_PROJECT_REF.supabase.co") {
     throw new Error("Replace the example domain values with the real public website and backend URLs.");
