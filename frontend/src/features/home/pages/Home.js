@@ -235,7 +235,7 @@ function HomeInner() {
 
   return (
     <>
-      <PageSeo title={lang === "ar" ? "سكاي لينس اليمن | التصوير الجوي والإنتاج البصري" : "Skylens-Yemen | Aerial Photography & Visual Production"} description={lang === "ar" ? "أستوديو يمني متخصص في التصوير الجوي والسينما بالدرون وإنتاج القصص البصرية من اليمن." : "A Yemeni aerial photography and drone cinema studio creating visual stories across Yemen."} image={settings?.hero_image} lang={lang} />
+      <PageSeo title={lang === "ar" ? "سكاي لينس اليمن | التصوير الجوي والإنتاج البصري" : "SKYLENSYEMEN | Aerial Photography & Visual Production"} description={lang === "ar" ? "أستوديو يمني متخصص في التصوير الجوي والسينما بالدرون وإنتاج القصص البصرية من اليمن." : "A Yemeni aerial photography and drone cinema studio creating visual stories across Yemen."} image={settings?.hero_image} lang={lang} />
       <Hero
         heroImage={{
           src: settings?.hero_image,

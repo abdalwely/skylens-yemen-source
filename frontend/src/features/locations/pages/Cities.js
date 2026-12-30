@@ -32,7 +32,7 @@ function Inner() {
 
   return (
     <>
-      <PageSeo title={lang === "ar" ? "المدن | سكاي لينس اليمن" : "Cities | Skylens-Yemen"} description={lang === "ar" ? "تصفح المدن اليمنية والمدن التجريبية وأعمال التصوير الجوي المرتبطة بكل مدينة." : "Browse cities and discover the aerial work associated with each location."} lang={lang} />
+      <PageSeo title={lang === "ar" ? "المدن | سكاي لينس اليمن" : "Cities | SKYLENSYEMEN"} description={lang === "ar" ? "تصفح المدن اليمنية والمدن التجريبية وأعمال التصوير الجوي المرتبطة بكل مدينة." : "Browse cities and discover the aerial work associated with each location."} lang={lang} />
       <PageHeader
         eyebrow={t("nav.cities")}
         title={t("cities.title")}

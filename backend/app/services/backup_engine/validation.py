@@ -127,7 +127,7 @@ def validate_zip_archive(content: bytes, *, include_media_content: bool = True):
             manifest = json_util.loads(archive.read("manifest.json"))
         except Exception:
             raise HTTPException(400, "ملف manifest.json غير قابل للقراءة")
-        if (not isinstance(manifest, dict) or manifest.get("format") != "skylens-yemen-backup"
+        if (not isinstance(manifest, dict) or manifest.get("format") != "SKYLENSYEMEN-backup"
                 or manifest.get("format_version") != 1 or manifest.get("media_bucket") != "skylens-media"
                 or manifest.get("database_file") != "database/collections.json"):
             raise HTTPException(409, "صيغة النسخة الاحتياطية أو مخزن المعاينات غير متوافق")

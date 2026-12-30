@@ -22,7 +22,7 @@ function Inner() {
 
   return (
     <>
-      <PageSeo title={lang === "ar" ? "مواقع التغطية | سكاي لينس اليمن" : "Coverage Locations | Skylens-Yemen"} description={lang === "ar" ? "تعرّف على الدول والمدن التي يعرضها معرض سكاي لينس اليمن للأعمال الجوية." : "Explore the countries and cities featured in the Skylens-Yemen aerial portfolio."} lang={lang} />
+      <PageSeo title={lang === "ar" ? "مواقع التغطية | سكاي لينس اليمن" : "Coverage Locations | SKYLENSYEMEN"} description={lang === "ar" ? "تعرّف على الدول والمدن التي يعرضها معرض سكاي لينس اليمن للأعمال الجوية." : "Explore the countries and cities featured in the SKYLENSYEMEN aerial portfolio."} lang={lang} />
       <PageHeader
         eyebrow={t("nav.locations")}
         title={t("locations.title")}

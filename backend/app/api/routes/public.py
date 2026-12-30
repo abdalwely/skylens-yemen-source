@@ -28,7 +28,7 @@ def public_project_card(document):
 
 @api_router.get("/")
 async def root():
-    return {"service": "skylens-yemen", "status": "ok"}
+    return {"service": "SKYLENSYEMEN", "status": "ok"}
 
 
 @api_router.get("/health")

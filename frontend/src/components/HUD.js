@@ -31,7 +31,7 @@ export function Logo({ compact = false }) {
       {logoImg ? (
         <img
           src={logoImg}
-          alt="Skylens-Yemen"
+          alt="SKYLENSYEMEN"
           className="h-9 w-9 rounded-xl border border-line object-cover"
         />
       ) : (

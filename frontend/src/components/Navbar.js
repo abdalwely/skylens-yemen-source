@@ -54,7 +54,7 @@ export default function Navbar() {
           <Link
             to="/"
             data-testid="nav-logo-link"
-            aria-label="Skylens-Yemen home"
+            aria-label="SKYLENSYEMEN home"
           >
             <Logo />
           </Link>

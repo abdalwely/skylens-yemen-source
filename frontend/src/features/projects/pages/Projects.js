@@ -21,7 +21,7 @@ function Inner() {
 
   return (
     <>
-      <PageSeo title={lang === "ar" ? "المشاريع | سكاي لينس اليمن" : "Projects | Skylens-Yemen"} description={lang === "ar" ? "شاهد المشاريع والأعمال البصرية التي يقدمها أستوديو سكاي لينس اليمن." : "Discover visual production projects by Skylens-Yemen."} lang={lang} />
+      <PageSeo title={lang === "ar" ? "المشاريع | سكاي لينس اليمن" : "Projects | SKYLENSYEMEN"} description={lang === "ar" ? "شاهد المشاريع والأعمال البصرية التي يقدمها أستوديو سكاي لينس اليمن." : "Discover visual production projects by SKYLENSYEMEN."} lang={lang} />
       <PageHeader
         eyebrow={t("projects.eyebrow")}
         title={t("projects.page_title")}

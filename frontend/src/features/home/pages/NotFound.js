@@ -8,7 +8,7 @@ export default function NotFound() {
   const { t } = useLang();
   return (
     <PageTransition testid="notfound-page">
-      <PageSeo title="404 | Skylens-Yemen" description="الصفحة المطلوبة غير موجودة." noindex />
+      <PageSeo title="404 | SKYLENSYEMEN" description="الصفحة المطلوبة غير موجودة." noindex />
       <section className="flex min-h-screen flex-col items-center justify-center gap-6 px-6 text-center">
         <div className="relative h-52 w-52" aria-hidden="true">
           <span className="absolute inset-0 rounded-full border border-line" />

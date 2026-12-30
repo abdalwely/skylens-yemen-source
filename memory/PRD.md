@@ -1,7 +1,7 @@
-# Skylens-Yemen — PRD
+# SKYLENSYEMEN — PRD
 
 ## Original Problem Statement
-بناء موقع احترافي متكامل لشركة Skylens-Yemen للتصوير الجوي والأعمال البصرية: موقع سينمائي ثنائي اللغة (عربي RTL افتراضي + إنجليزي LTR)، بحركات مستوحاة من حركة الكاميرا والدرون، بيانات تجريبية جاهزة في قاعدة البيانات قابلة للإدارة والتمييز (is_demo)، ولوحة تحكم إدارية شاملة. طلب المستخدم البناء على مرحلتين: (1) الموقع العام أولاً، (2) لوحة التحكم بعد موافقته.
+بناء موقع احترافي متكامل لشركة SKYLENSYEMEN للتصوير الجوي والأعمال البصرية: موقع سينمائي ثنائي اللغة (عربي RTL افتراضي + إنجليزي LTR)، بحركات مستوحاة من حركة الكاميرا والدرون، بيانات تجريبية جاهزة في قاعدة البيانات قابلة للإدارة والتمييز (is_demo)، ولوحة تحكم إدارية شاملة. طلب المستخدم البناء على مرحلتين: (1) الموقع العام أولاً، (2) لوحة التحكم بعد موافقته.
 
 ## User Decisions (confirmed via ask_human)
 - المظهر: داكن سينمائي (obsidian + amber/cyan) — مؤكد من المستخدم.
@@ -37,7 +37,7 @@
 - Media manager (/admin/media): 30 images with usage map, copy/open.
 - Content updates: city socotra renamed to «جزيرة دم الاخوين»; spelling normalized «سقوطرى»→«سقطرى» in DB + seed file.
 - Verified: curl auth chain (401/lockout/login/me), CRUD draft→publish→delete visibility flow, hide-all → public stats 0 → show-all restores, settings roundtrip, full UI flows via screenshots.
-- Full source ZIP served at /skylens-yemen-source.zip (rebuilt on request).
+- Full source ZIP served at /SKYLENSYEMEN-source.zip (rebuilt on request).
 
 ## Backlog (remaining from original doc)
 - P1: Image upload to object storage (currently URL-based management, per user request صور قابلة للتغيير من القاعدة).

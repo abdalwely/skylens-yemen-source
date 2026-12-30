@@ -23,7 +23,7 @@ function Inner() {
   const { t, L, lang } = useLang();
   const { data: project, loading, error } = useFetch(`/projects/${slug}`);
 
-  const seoTitle = project ? `${L(project.title_ar, project.title_en)} | Skylens-Yemen` : "المشاريع | Skylens-Yemen";
+  const seoTitle = project ? `${L(project.title_ar, project.title_en)} | SKYLENSYEMEN` : "المشاريع | SKYLENSYEMEN";
   const seoDescription = project ? L(project.desc_ar, project.desc_en) : "اكتشف مشاريع سكاي لينس اليمن.";
   const pageSeo = <PageSeo title={seoTitle} description={seoDescription} image={project?.cover_image} lang={lang} />;
 

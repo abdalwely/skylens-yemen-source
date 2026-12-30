@@ -39,7 +39,7 @@ function Inner() {
 
   return (
     <>
-      <PageSeo title={city ? `${L(city.name_ar, city.name_en)} | Skylens-Yemen` : "المدن | Skylens-Yemen"} description={city ? L(city.desc_ar, city.desc_en) : "اكتشف المدن وأعمالها الجوية."} image={city?.cover_image} lang={lang} />
+      <PageSeo title={city ? `${L(city.name_ar, city.name_en)} | SKYLENSYEMEN` : "المدن | SKYLENSYEMEN"} description={city ? L(city.desc_ar, city.desc_en) : "اكتشف المدن وأعمالها الجوية."} image={city?.cover_image} lang={lang} />
       <section className="relative h-[54vh] min-h-[400px] overflow-hidden">
         <img
           src={city.cover_image || IMAGE_FALLBACK}

@@ -18,7 +18,7 @@ This frontend uses React Router (client-side rendering) and includes route-level
    - `https://www.skylensyemen.com/robots.txt`
    - `https://www.skylensyemen.com/sitemap.xml`
    - `https://www.skylensyemen.com/favicon.svg`
-   - `https://www.skylensyemen.com/images/skylens-yemen-og.jpg`
+   - `https://www.skylensyemen.com/images/SKYLENSYEMEN-og.jpg`
 3. In Google Search Console, inspect the `www` homepage and each important public route, then request indexing where appropriate.
 4. Submit `https://www.skylensyemen.com/sitemap.xml` in the Sitemaps report. If the old non-www sitemap is already submitted, it can remain temporarily; after confirming the new sitemap is processed, remove the old entry if desired.
 

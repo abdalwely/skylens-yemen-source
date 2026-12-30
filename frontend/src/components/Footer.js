@@ -164,7 +164,7 @@ export default function Footer() {
         <div className="mt-14 flex flex-col gap-4 border-t border-line pt-6 text-xs text-ink3 sm:flex-row sm:items-center sm:justify-between">
           <p data-testid="footer-copyright">
             {L(settings?.copyright_ar, settings?.copyright_en) ||
-              `© ${year} Skylens-Yemen — ${t("footer.rights")}`}
+              `© ${year} SKYLENSYEMEN — ${t("footer.rights")}`}
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <span dir="ltr" className="font-mono tracking-[0.12em]">

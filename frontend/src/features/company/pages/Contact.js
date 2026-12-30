@@ -41,7 +41,7 @@ function Inner() {
 
   return (
     <>
-      <PageSeo title={lang === "ar" ? "تواصل معنا | سكاي لينس اليمن" : "Contact Skylens-Yemen"} description={t("contact.desc")} lang={lang} />
+      <PageSeo title={lang === "ar" ? "تواصل معنا | سكاي لينس اليمن" : "Contact SKYLENSYEMEN"} description={t("contact.desc")} lang={lang} />
       <PageHeader
         eyebrow={t("nav.contact")}
         title={t("contact.title")}
@@ -152,7 +152,7 @@ function Inner() {
               dir="ltr"
               className="mt-16 text-center font-mono text-[10px] uppercase tracking-[0.3em] text-ink3"
             >
-              Skylens-Yemen · Sana'a · Yemen · UTC+3
+              SKYLENSYEMEN · Sana'a · Yemen · UTC+3
             </p>
           </Reveal>
         </div>

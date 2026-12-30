@@ -89,7 +89,7 @@ export default function AdminLayout() {
 
   return (
     <>
-      <PageSeo title="Skylens-Yemen Admin" description="لوحة إدارة محتوى SkyLens Yemen." noindex />
+      <PageSeo title="SKYLENSYEMEN Admin" description="لوحة إدارة محتوى SkyLens Yemen." noindex />
       <div dir="rtl" className="min-h-screen bg-void" data-testid="admin-layout">
       {/* Sidebar */}
       <aside ref={desktopSidebarRef} className="admin-sidebar fixed inset-y-0 start-0 z-40 hidden h-dvh max-h-dvh min-h-0 w-64 flex-col border-e border-line bg-surface/70 backdrop-blur-xl lg:flex">
@@ -137,7 +137,7 @@ export default function AdminLayout() {
       {/* Content */}
       <main className="min-w-0 px-4 py-6 md:px-8 lg:ms-64 lg:py-8">
         <div className="mb-6 flex items-center justify-between">
-          <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-ink3">Skylens-Yemen / Admin</p>
+          <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-ink3">SKYLENSYEMEN / Admin</p>
           <Link to="/" target="_blank" data-testid="admin-view-site-link" className="inline-flex items-center gap-1.5 text-xs font-bold text-ink2 transition-colors hover:text-primary">
             عرض الموقع <ExternalLink className="h-3.5 w-3.5" />
           </Link>

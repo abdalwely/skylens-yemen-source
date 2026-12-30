@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Demo seed data for Skylens-Yemen. All records carry is_demo=True.
+"""Demo seed data for SKYLENSYEMEN. All records carry is_demo=True.
 Image URLs are stored as plain fields so they can be replaced later from the admin panel."""
 from datetime import datetime, timezone
 
@@ -303,7 +303,7 @@ DEMO_PAGES = [
     {"slug": "home_intro",
      "title_ar": "أستوديو السماء اليمني", "title_en": "Yemen's Aerial Studio",
      "body_ar": "سكاي لينس - اليمن فريق يمني متخصص في التصوير الجوي والإنتاج البصري. ندير أسطولاً من الدرونات السينمائية ووحدات FPV، ونصنع من جبال اليمن وسواحلها ومدنها قصصاً بصرية تُروى بدقة 4K و8K. كل عمل في معرضنا يبدأ بمهمة طيران حقيقية: تخطيط، تصاريح، إقلاع، ثم لقطة واحدة تستحق البقاء.",
-     "body_en": "Skylens-Yemen is a Yemeni team specializing in aerial photography and visual production. We fly a fleet of cinema drones and FPV rigs, and turn Yemen's mountains, coasts and cities into visual stories told in 4K and 8K. Every piece in our gallery starts as a real flight mission: planning, permits, takeoff — then the one frame worth keeping.",
+     "body_en": "SKYLENSYEMEN is a Yemeni team specializing in aerial photography and visual production. We fly a fleet of cinema drones and FPV rigs, and turn Yemen's mountains, coasts and cities into visual stories told in 4K and 8K. Every piece in our gallery starts as a real flight mission: planning, permits, takeoff — then the one frame worth keeping.",
      "is_demo": True, "published": True, "sort_order": 1},
     {"slug": "about",
      "title_ar": "من نحن", "title_en": "About Us",
@@ -314,7 +314,7 @@ DEMO_PAGES = [
 
 DEMO_SETTINGS = {
     "key": "main",
-    "brand_ar": "سكاي لينس - اليمن", "brand_en": "Skylens-Yemen",
+    "brand_ar": "سكاي لينس - اليمن", "brand_en": "SKYLENSYEMEN",
     "tagline_ar": "أستوديو تصوير جوي وسينما درون", "tagline_en": "Aerial photography & drone cinema studio",
     "hero_image": IMG["hero"],
     "hero_title_ar": "نصوّر اليمن|من حيث تبدأ السماء",
@@ -323,7 +323,7 @@ DEMO_SETTINGS = {
     "hero_sub_en": "A cinema drone fleet, certified pilots, and visual stories in 4K & 8K — from the heart of Yemen to the screen.",
     "logo_image": None,
     "copyright_ar": "© 2026 سكاي لينس - اليمن. جميع الحقوق محفوظة.",
-    "copyright_en": "© 2026 Skylens-Yemen. All rights reserved.",
+    "copyright_en": "© 2026 SKYLENSYEMEN. All rights reserved.",
     "colors": {
         "background": "#08090C", "surface": "#0E1117", "card": "#141822",
         "primary": "#E5A93C", "secondary": "#00E5FF",
@@ -337,12 +337,12 @@ DEMO_SETTINGS = {
         "respect_reduced_motion": True
     },
     "contact": {
-        "email": "contact@skylens-yemen.com",
+        "email": "contact@SKYLENSYEMEN.com",
         "whatsapp": "https://wa.me/967770000000",
         "whatsapp_label": "+967 770 000 000",
         "socials": [
             {"platform": "instagram", "url": "https://instagram.com/skylens.yemen", "label_ar": "إنستغرام", "label_en": "Instagram"},
-            {"platform": "youtube", "url": "https://youtube.com/@skylens-yemen", "label_ar": "يوتيوب", "label_en": "YouTube"},
+            {"platform": "youtube", "url": "https://youtube.com/@SKYLENSYEMEN", "label_ar": "يوتيوب", "label_en": "YouTube"},
             {"platform": "x", "url": "https://x.com/skylensyemen", "label_ar": "إكس (تويتر)", "label_en": "X (Twitter)"},
             {"platform": "behance", "url": "https://behance.net/skylensyemen", "label_ar": "بيهانس", "label_en": "Behance"}
         ]

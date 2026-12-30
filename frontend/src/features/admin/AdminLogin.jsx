@@ -34,14 +34,14 @@ export default function AdminLogin() {
 
   return (
     <>
-    <PageSeo title="Skylens-Yemen Admin Login" description="تسجيل الدخول إلى لوحة إدارة SkyLens Yemen." noindex />
+    <PageSeo title="SKYLENSYEMEN Admin Login" description="تسجيل الدخول إلى لوحة إدارة SkyLens Yemen." noindex />
     <div dir="rtl" className="flex min-h-screen items-center justify-center bg-void px-4" data-testid="admin-login-page">
       <div className="w-full max-w-sm rounded-2xl border border-line bg-surface p-8 shadow-2xl">
         <div className="mb-8 flex flex-col items-center gap-4 text-center">
           <Logo />
           <div>
             <h1 className="text-xl font-extrabold text-ink">لوحة التحكم</h1>
-            <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.25em] text-ink3">Skylens-Yemen Admin</p>
+            <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.25em] text-ink3">SKYLENSYEMEN Admin</p>
           </div>
         </div>
         <form onSubmit={submit} className="space-y-4">

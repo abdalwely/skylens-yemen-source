@@ -3,7 +3,7 @@ import { useEffect } from "react";
 const DEFAULT_TITLE = "سكاي لينس اليمن | تصوير جوي وإنتاج سينمائي وبصري";
 const DEFAULT_DESCRIPTION =
   "أستوديو يمني متخصص في التصوير الجوي بالدرون والإنتاج السينمائي والبصري وتوثيق المشاريع والمدن والمناظر الطبيعية في اليمن.";
-const DEFAULT_IMAGE = "/images/skylens-yemen-og.jpg";
+const DEFAULT_IMAGE = "/images/SKYLENSYEMEN-og.jpg";
 
 function ensureMeta(attribute, key, content) {
   let element = document.head.querySelector(`meta[${attribute}="${key}"]`);

@@ -27,7 +27,7 @@ function Inner() {
   const { data: item, loading, error } = useFetch(`/portfolio/${slug}`);
   const { data: cities } = useFetch("/cities");
 
-  const seoTitle = item ? `${L(item.title_ar, item.title_en)} | Skylens-Yemen` : "معرض الأعمال | Skylens-Yemen";
+  const seoTitle = item ? `${L(item.title_ar, item.title_en)} | SKYLENSYEMEN` : "معرض الأعمال | SKYLENSYEMEN";
   const seoDescription = item ? L(item.desc_ar, item.desc_en) : "اكتشف الأعمال الجوية لسكاي لينس اليمن.";
   const pageSeo = <PageSeo title={seoTitle} description={seoDescription} image={item?.cover_image} lang={lang} />;
 

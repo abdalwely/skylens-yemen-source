@@ -20,7 +20,7 @@ function Inner() {
 
   return (
     <>
-      <PageSeo title={lang === "ar" ? "خدمات التصوير الجوي | سكاي لينس اليمن" : "Aerial Production Services | Skylens-Yemen"} description={lang === "ar" ? "خدمات التصوير الجوي والإنتاج السينمائي والمسح البصري من أستوديو سكاي لينس اليمن." : "Aerial photography, drone cinema and visual production services by Skylens-Yemen."} lang={lang} />
+      <PageSeo title={lang === "ar" ? "خدمات التصوير الجوي | سكاي لينس اليمن" : "Aerial Production Services | SKYLENSYEMEN"} description={lang === "ar" ? "خدمات التصوير الجوي والإنتاج السينمائي والمسح البصري من أستوديو سكاي لينس اليمن." : "Aerial photography, drone cinema and visual production services by SKYLENSYEMEN."} lang={lang} />
       <PageHeader
         eyebrow={t("services.eyebrow")}
         title={t("services.page_title")}

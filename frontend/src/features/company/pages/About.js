@@ -66,7 +66,7 @@ function Inner() {
 
   return (
     <>
-      <PageSeo title={lang === "ar" ? "من نحن | سكاي لينس اليمن" : "About Skylens-Yemen"} description={L(page?.body_ar, page?.body_en) || t("about.desc")} image={introImage} lang={lang} />
+      <PageSeo title={lang === "ar" ? "من نحن | سكاي لينس اليمن" : "About SKYLENSYEMEN"} description={L(page?.body_ar, page?.body_en) || t("about.desc")} image={introImage} lang={lang} />
       <PageHeader
         eyebrow={t("intro.eyebrow")}
         title={t("about.title")}

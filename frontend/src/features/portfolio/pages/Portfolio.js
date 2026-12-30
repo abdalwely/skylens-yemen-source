@@ -97,7 +97,7 @@ function Inner() {
 
   return (
     <>
-      <PageSeo title={lang === "ar" ? "أعمالنا | سكاي لينس اليمن" : "Our Work | Skylens-Yemen"} description={lang === "ar" ? "استكشف مختارات التصوير الجوي والأعمال البصرية في اليمن، مع إمكانية التصفية حسب الموقع والنوع." : "Explore aerial photography and visual work from Yemen, filterable by location and category."} lang={lang} />
+      <PageSeo title={lang === "ar" ? "أعمالنا | سكاي لينس اليمن" : "Our Work | SKYLENSYEMEN"} description={lang === "ar" ? "استكشف مختارات التصوير الجوي والأعمال البصرية في اليمن، مع إمكانية التصفية حسب الموقع والنوع." : "Explore aerial photography and visual work from Yemen, filterable by location and category."} lang={lang} />
       <PageHeader
         eyebrow={t("filter.type.aerial")}
         title={lang === "ar" ? "أعمالنا" : "Our Work"}

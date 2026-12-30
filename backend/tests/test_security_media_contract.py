@@ -107,7 +107,7 @@ def test_zip_backup_contains_database_manifest_preview_files_and_hash_validation
     assert 'await walk("media")' in listing
     assert "await walk(object_path)" in listing
     for required in (
-        '"format": "skylens-yemen-backup"',
+        '"format": "SKYLENSYEMEN-backup"',
         '"media_bucket": "skylens-media"',
         '"database/collections.json"',
         '"manifest.json"',

@@ -1,4 +1,4 @@
-// Skylens-Yemen — resilient static production server (default port 3100, SPA fallback).
+// SKYLENSYEMEN — resilient static production server (default port 3100, SPA fallback).
 // Never 502s: if the build folder is missing (pod restart wipes build artifacts),
 // it serves a branded auto-refreshing page and rebuilds in the background.
 const http = require("http");
@@ -38,7 +38,7 @@ const STARTING_HTML = `<!doctype html>
 <meta charset="utf-8" />
 <meta http-equiv="refresh" content="6" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Skylens-Yemen | سكاي لينس</title>
+<title>SkylensYemen | سكاي لينس</title>
 <style>
   body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#08090C;font-family:'Segoe UI',Tahoma,sans-serif}
   .ring{width:46px;height:46px;border-radius:50%;border:3px solid #232838;border-top-color:#E5A93C;animation:spin 1s linear infinite}
@@ -52,7 +52,7 @@ const STARTING_HTML = `<!doctype html>
   <div class="ring"></div>
   <h1>سكاي لينس - اليمن</h1>
   <p>الموقع يُجهَّز الآن — سيتم التحميل تلقائياً خلال لحظات</p>
-  <p class="mono">Skylens-Yemen · warming up</p>
+  <p class="mono">SKYLENSYEMEN · warming up</p>
 </body>
 </html>`;
 

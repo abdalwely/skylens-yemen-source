@@ -54,7 +54,7 @@ async def create_backup_archive(backup_type: str = "manual", reason: str | None 
     cloud_upload_started = False
     cloud_upload_completed = False
     manifest = {
-        "format": "skylens-yemen-backup", "format_version": 1,
+        "format": "SKYLENSYEMEN-backup", "format_version": 1,
         "backup_type": backup_type,
         "backup_reason": (reason or ("pre_restore" if backup_type == "safety" else "manual_request")),
         "restore_target": restore_target if backup_type == "safety" else None,

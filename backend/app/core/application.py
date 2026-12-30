@@ -2,7 +2,7 @@
 import logging
 from fastapi import FastAPI, APIRouter
 
-app = FastAPI(title="Skylens-Yemen API")
+app = FastAPI(title="SKYLENSYEMEN API")
 api_router = APIRouter(prefix="/api")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(name)s - %(levelname)s - %(message)s")
-logger = logging.getLogger("skylens-yemen")
+logger = logging.getLogger("SKYLENSYEMEN")
